@@ -1,0 +1,6 @@
+customtkinter
+Pillow
+numpy
+tensorflow
+matplotlib
+scikit-learn
